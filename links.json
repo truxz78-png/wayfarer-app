@@ -26,6 +26,11 @@
       "intro": "Day trips, museums, theme parks and guided tours."
     },
     {
+      "id": "beach",
+      "title": "Beach & sea activities",
+      "intro": "Water sports at beaches around the world: jet ski, surf lessons, scuba diving and snorkeling."
+    },
+    {
       "id": "transfers",
       "title": "Airport transfers",
       "intro": "Pre-booked rides between the airport and your stay."
@@ -733,6 +738,72 @@
       "last_result": {
         "primary": "unclear: stayed on redirect page ujhjj.com",
         "official": "ok: HTTP 200"
+      }
+    },
+    {
+      "id": "gyg-jetski",
+      "name": "GetYourGuide · Jet ski",
+      "category": "beach",
+      "desc": "Jet ski rentals and tours on beaches around the world.",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://gyg.me/6J1ST6jN",
+        "backup": null,
+        "official": "https://www.getyourguide.com/s/?q=jet+ski"
+      },
+      "expect": [
+        "getyourguide"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "gyg-surf",
+      "name": "GetYourGuide · Surf",
+      "category": "beach",
+      "desc": "Surf lessons for beginners and all levels, around the world.",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://gyg.me/KV83NpRu",
+        "backup": null,
+        "official": "https://www.getyourguide.com/s/?q=surf+lessons"
+      },
+      "expect": [
+        "getyourguide"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "gyg-diving",
+      "name": "GetYourGuide · Scuba diving",
+      "category": "beach",
+      "desc": "Scuba diving and snorkeling trips, including first dives for beginners.",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://gyg.me/0AtMxs4F",
+        "backup": null,
+        "official": "https://www.getyourguide.com/s/?q=scuba+diving"
+      },
+      "expect": [
+        "getyourguide"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
       }
     }
   ]
