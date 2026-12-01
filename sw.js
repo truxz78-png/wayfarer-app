@@ -1,4 +1,4 @@
-const CACHE_NAME = "wayfarer-v3";
+const CACHE_NAME = "wayfarer-v4";
 const urlsToCache = [
   "/wayfarer-app/",
   "/wayfarer-app/index.html",

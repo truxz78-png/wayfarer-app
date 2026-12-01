@@ -1,0 +1,25 @@
+name: Weekly health check
+on:
+  schedule:
+    - cron: '13 15 * * 1'   # Mondays 11:13 a.m. Dominican Republic
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Playwright (phone browser for the start-up test)
+        run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Check the app (only checks and reports, never changes anything)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/health_check.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wayfarer-arranque
+          path: health/

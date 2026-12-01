@@ -6,6 +6,11 @@ import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.View;
+import android.view.ViewTreeObserver;
+import android.webkit.JavascriptInterface;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -18,6 +23,7 @@ public class MainActivity extends AppCompatActivity {
     private WebView webView;
     private static final String SITE_URL = "https://truxz78-png.github.io/wayfarer-app/";
     private static final String SITE_HOST = "truxz78-png.github.io";
+    private volatile boolean ready = false;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -25,11 +31,35 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
         webView = findViewById(R.id.webview);
+        webView.setBackgroundColor(0xFF0E2233); // never a white page while loading
+
+        // Keep the splash screen until the page says it is ready in its
+        // language (translate.js calls WfApp.ready()). Safety limit: 4 s.
+        final View content = findViewById(android.R.id.content);
+        content.getViewTreeObserver().addOnPreDrawListener(new ViewTreeObserver.OnPreDrawListener() {
+            @Override
+            public boolean onPreDraw() {
+                if (ready) {
+                    content.getViewTreeObserver().removeOnPreDrawListener(this);
+                    return true;
+                }
+                return false;
+            }
+        });
+        new Handler(Looper.getMainLooper()).postDelayed(this::markReady, 4000);
+
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
         settings.setLoadWithOverviewMode(true);
         settings.setUseWideViewPort(true);
+
+        webView.addJavascriptInterface(new Object() {
+            @JavascriptInterface
+            public void ready() {
+                runOnUiThread(MainActivity.this::markReady);
+            }
+        }, "WfApp");
 
         webView.setWebViewClient(new WebViewClient() {
             @Override
@@ -50,6 +80,13 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         });
+    }
+
+    private void markReady() {
+        if (ready) return;
+        ready = true;
+        View content = findViewById(android.R.id.content);
+        if (content != null) content.invalidate();
     }
 
     private boolean handleUrl(Uri uri) {

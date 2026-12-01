@@ -48,7 +48,11 @@
     (navigator.languages && navigator.languages[0]) || navigator.language || navigator.userLanguage || 'en');
 
   setupLanguageButton();
-  if (LANG === SOURCE) return;
+  if (LANG === SOURCE) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', notifyReady);
+    else notifyReady();
+    return;
+  }
 
   // Brand names: never translated (exact match, case-insensitive).
   var BRANDS = [
@@ -138,11 +142,11 @@
     }
   }
   var pending = {};
-  function translateText(text, apply) {
+  function translateText(text, apply, urgent) {
     if (cache[text]) { apply(cache[text]); return; }
     if (pending[text]) { pending[text].push(apply); return; }
     pending[text] = [apply];
-    queue.push({ text: text, done: function (t) {
+    queue[urgent ? 'unshift' : 'push']({ text: text, done: function (t) {
       (pending[text] || []).forEach(function (fn) { fn(t); });
       delete pending[text];
     } });
@@ -160,10 +164,26 @@
     if (skipped(node)) return;
     if (done) done.add(node);
     var lead = original.match(/^\s*/)[0], tail = original.match(/\s*$/)[0];
+    var first = firstPass && onFirstScreen(node);
+    if (first) firstLeft++;
+    var finished = false;
+    function finish() { if (first && !finished) { finished = true; firstLeft--; checkFirst(); } }
     translateText(text, function (t) {
       if (node.nodeValue === original) node.nodeValue = lead + fixNames(fixCapital(text, t)) + tail;
-    });
+      finish();
+    }, first);
+    if (first) setTimeout(finish, 3500); // a text that fails stays in English
   }
+
+  // First screen = what the visitor sees when the app opens.
+  var firstPass = false, firstLeft = 0;
+  function onFirstScreen(node) {
+    var el = node.parentElement;
+    if (!el || !el.getBoundingClientRect) return false;
+    var r = el.getBoundingClientRect();
+    return r.bottom > 0 && r.top < (window.innerHeight || 800) * 1.1 && (r.width > 0 || r.height > 0);
+  }
+  function checkFirst() { if (!firstPass && firstLeft <= 0) notifyReady(); }
 
   function translateTree(root) {
     if (!root) return;
@@ -175,10 +195,23 @@
     nodes.forEach(translateNode);
   }
 
+  // Tell the Android app the page is ready in its language, so it can
+  // remove the splash screen (no white page, no English flash).
+  // In a normal browser window.WfApp does not exist and nothing happens.
+  var readySent = false;
+  function notifyReady() {
+    if (readySent) return;
+    readySent = true;
+    setTimeout(function () { try { if (window.WfApp) window.WfApp.ready(); } catch (e) {} }, 120);
+  }
+
   function start() {
     document.documentElement.setAttribute('lang', LANG === 'iw' ? 'he' : LANG);
     if (RTL[LANG]) document.documentElement.setAttribute('dir', 'rtl');
+    firstPass = true;
     translateTree(document.body);
+    firstPass = false;
+    checkFirst();
     if (document.title && !brandSet[document.title.trim().toLowerCase()]) {
       var t0 = document.title;
       translateText(t0, function (t) { if (document.title === t0) document.title = fixNames(fixCapital(t0, t)); });
@@ -261,6 +294,6 @@
     else build();
   }
 
-  if (document.readyState === 'complete') start();
-  else window.addEventListener('load', start);
+  if (document.readyState !== 'loading') start();
+  else document.addEventListener('DOMContentLoaded', start);
 })();
