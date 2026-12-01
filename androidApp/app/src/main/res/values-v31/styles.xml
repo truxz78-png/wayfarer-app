@@ -10,6 +10,6 @@
         <item name="android:windowBackground">#0E2233</item>
         <item name="android:colorBackground">#0E2233</item>
         <item name="android:windowSplashScreenBackground">#0E2233</item>
-        <item name="android:windowSplashScreenIconBackgroundColor">#0E2233</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#1D3A5C</item>
     </style>
 </resources>
