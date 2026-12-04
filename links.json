@@ -805,6 +805,57 @@
         "backup": 0,
         "official": 0
       }
+    },
+    {
+      "id": "pricetravel",
+      "name": "PriceTravel",
+      "category": "hotels",
+      "desc": "Hotels, flights and vacation packages in Mexico (for travelers in Mexico)",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "MX"
+      ],
+      "links": {
+        "primary": "https://ogsib.com/g/z4cgp2zr4d6d70b4f456309f617b02/",
+        "backup": null,
+        "official": "https://www.pricetravel.com/"
+      },
+      "expect": [
+        "pricetravel"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "barcelo",
+      "name": "Barceló Hotels",
+      "category": "hotels",
+      "desc": "Barceló resorts and hotels, including Punta Cana and Mexico (for travelers in Mexico and Brazil)",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "MX",
+        "BR"
+      ],
+      "links": {
+        "primary": "https://rzekl.com/g/vpzo6yorzq6d70b4f456465bc89443/",
+        "backup": null,
+        "official": "https://www.barcelo.com/"
+      },
+      "expect": [
+        "barcelo"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
     }
   ]
 }

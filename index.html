@@ -574,6 +574,22 @@
 <script>
   // All partner links live in links.json (primary / backup / official).
   // The weekly robot chooses the "active" one; the page just uses it.
+  // Partners that only pay for visitors from some countries ("only": ["MX"]).
+  // Country guessed from the phone's time zone or language; ?region=mx to test.
+  const userCountries = (function(){
+    const set = new Set();
+    try { const r = new URLSearchParams(location.search).get('region'); if (r) set.add(r.toUpperCase()); } catch(e){}
+    try {
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+      if (/^America\/(Mexico_City|Cancun|Merida|Monterrey|Matamoros|Chihuahua|Ciudad_Juarez|Ojinaga|Mazatlan|Bahia_Banderas|Hermosillo|Tijuana)$/.test(tz)) set.add('MX');
+      if (/^America\/(Sao_Paulo|Bahia|Fortaleza|Recife|Maceio|Belem|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Rio_Branco|Araguaina|Santarem|Noronha|Eirunepe)$/.test(tz)) set.add('BR');
+    } catch(e){}
+    (navigator.languages || [navigator.language || '']).forEach(l => {
+      const m = String(l).match(/[-_]([A-Za-z]{2})$/); if (m && /^(MX|BR)$/i.test(m[1])) set.add(m[1].toUpperCase());
+    });
+    return set;
+  })();
+  function allowedHere(p){ return !p.only || p.only.some(c => userCountries.has(c)); }
   function activeUrl(p){
     const order = [p.active, 'primary', 'backup', 'official'];
     for (const k of order){ if (k && p.links && p.links[k]) return p.links[k]; }
@@ -611,7 +627,7 @@
   function renderGroups(data){
     const box = document.getElementById('partner-groups');
     (data.categories || []).forEach(cat => {
-      const items = data.partners.filter(p => p.category === cat.id && !p.quick && p.enabled !== false && activeUrl(p));
+      const items = data.partners.filter(p => p.category === cat.id && !p.quick && p.enabled !== false && allowedHere(p) && activeUrl(p));
       if (!items.length) return;
       const d = document.createElement('details');
       d.className = 'guide-article';
