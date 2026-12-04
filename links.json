@@ -36,6 +36,11 @@
       "intro": "Pre-booked rides between the airport and your stay."
     },
     {
+      "id": "ground",
+      "title": "Trains & car rentals",
+      "intro": "Get around on the ground: train tickets in Italy and car rentals worldwide."
+    },
+    {
       "id": "food",
       "title": "Restaurants",
       "intro": "Restaurant bookings and dining deals."
@@ -849,6 +854,50 @@
       },
       "expect": [
         "barcelo"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "italiarail",
+      "name": "ItaliaRail",
+      "category": "ground",
+      "desc": "Train tickets across Italy: Rome, Florence, Venice, Milan and more",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://ujhjj.com/g/ca326rdm5v6d70b4f456ef1cea9751/",
+        "backup": null,
+        "official": "https://www.italiarail.com/"
+      },
+      "expect": [
+        "italiarail"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "discovercars",
+      "name": "DiscoverCars",
+      "category": "ground",
+      "desc": "Compare car rentals from local and global companies worldwide",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://naiawork.com/g/wqjhitsyjq6d70b4f4565ea594bb46/",
+        "backup": null,
+        "official": "https://www.discovercars.com/"
+      },
+      "expect": [
+        "discovercars"
       ],
       "active": "primary",
       "fails": {
