@@ -73,7 +73,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -103,7 +103,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -133,7 +133,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 202",
         "official": "ok: HTTP 202"
@@ -163,7 +163,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -193,7 +193,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "backup": "ok: HTTP 200",
@@ -224,7 +224,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -254,7 +254,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200"
       },
@@ -283,7 +283,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -310,9 +310,9 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
-        "primary": "ok: HTTP 200",
+        "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
       }
     },
@@ -337,7 +337,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
@@ -364,7 +364,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200"
       }
@@ -390,7 +390,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "unclear: slow or ignores robots (ReadTimeout)",
         "official": "unclear: slow or ignores robots (ReadTimeout)"
@@ -445,7 +445,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
@@ -497,7 +497,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -524,7 +524,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -551,7 +551,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -578,7 +578,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
@@ -605,7 +605,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
@@ -632,7 +632,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -659,7 +659,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -686,7 +686,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "unclear: HTTP 423"
       }
@@ -712,7 +712,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -739,7 +739,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-01 03:56 UTC",
+      "last_check": "2026-12-08 03:01 UTC",
       "last_result": {
         "primary": "unclear: stayed on redirect page ujhjj.com",
         "official": "ok: HTTP 200"
@@ -765,7 +765,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "unclear: HTTP 403 (site blocks robots)",
+        "official": "unclear: HTTP 403 (site blocks robots)"
+      },
+      "last_check": "2026-12-08 03:01 UTC"
     },
     {
       "id": "gyg-surf",
@@ -787,7 +792,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "unclear: HTTP 403 (site blocks robots)",
+        "official": "unclear: HTTP 403 (site blocks robots)"
+      },
+      "last_check": "2026-12-08 03:01 UTC"
     },
     {
       "id": "gyg-diving",
@@ -809,7 +819,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "unclear: HTTP 403 (site blocks robots)",
+        "official": "unclear: HTTP 403 (site blocks robots)"
+      },
+      "last_check": "2026-12-08 03:01 UTC"
     },
     {
       "id": "pricetravel",
@@ -834,7 +849,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-08 03:01 UTC"
     },
     {
       "id": "barcelo",
@@ -857,10 +877,15 @@
       ],
       "active": "primary",
       "fails": {
-        "primary": 0,
+        "primary": 1,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "fail: ended on another site: clk.tradedoubler.com",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-08 03:01 UTC"
     },
     {
       "id": "italiarail",
@@ -882,7 +907,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-08 03:01 UTC"
     },
     {
       "id": "discovercars",
@@ -904,7 +934,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-08 03:01 UTC"
     }
   ]
 }
