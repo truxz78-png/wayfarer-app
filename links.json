@@ -16,6 +16,11 @@
       "intro": "Help when a flight is delayed, canceled or overbooked."
     },
     {
+      "id": "insurance",
+      "title": "Travel insurance",
+      "intro": "More travel insurance options for travelers in some countries."
+    },
+    {
       "id": "hotels",
       "title": "More places to stay",
       "intro": "Extra hotel search options and hotel memberships."
@@ -298,7 +303,7 @@
       "enabled": true,
       "links": {
         "primary": "https://invl.me/clo2ff7",
-        "backup": null,
+        "backup": "https://io20.info/6b17e9562f443",
         "official": "https://www.airpaz.com/"
       },
       "expect": [
@@ -940,6 +945,100 @@
         "official": "ok: HTTP 200"
       },
       "last_check": "2026-12-08 03:01 UTC"
+    },
+    {
+      "id": "gol",
+      "name": "GOL Airlines",
+      "category": "flights",
+      "desc": "Domestic and international flights with GOL, a Brazilian airline (for travelers in Brazil)",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "BR"
+      ],
+      "links": {
+        "primary": "https://i03o.xyz/6b1a84f8a25f8",
+        "backup": null,
+        "official": "https://www.voegol.com.br/"
+      },
+      "expect": [
+        "voegol"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "income",
+      "name": "Income Insurance",
+      "category": "insurance",
+      "desc": "Travel insurance from Income, a Singapore insurer (for travelers in Singapore)",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "SG"
+      ],
+      "links": {
+        "primary": "https://io10.info/6b179db00440d",
+        "backup": null,
+        "official": "https://www.income.com.sg/"
+      },
+      "expect": [
+        "income.com.sg"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "pelago",
+      "name": "Pelago",
+      "category": "tours",
+      "desc": "Tours, attractions and experiences across Asia-Pacific on Pelago",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://z05o.xyz/6b1a845e14800",
+        "backup": null,
+        "official": "https://www.pelago.com/"
+      },
+      "expect": [
+        "pelago"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "byfood",
+      "name": "byFood",
+      "category": "food",
+      "desc": "Food tours, cooking classes and restaurant bookings in Japan on byFood",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://z05o.xyz/6b19e8006ba14",
+        "backup": null,
+        "official": "https://www.byfood.com/"
+      },
+      "expect": [
+        "byfood"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
     }
   ]
 }

@@ -579,13 +579,25 @@
   const userCountries = (function(){
     const set = new Set();
     try { const r = new URLSearchParams(location.search).get('region'); if (r) set.add(r.toUpperCase()); } catch(e){}
+    const byZone = {
+      MX: /^America\/(Mexico_City|Cancun|Merida|Monterrey|Matamoros|Chihuahua|Ciudad_Juarez|Ojinaga|Mazatlan|Bahia_Banderas|Hermosillo|Tijuana)$/,
+      BR: /^America\/(Sao_Paulo|Bahia|Fortaleza|Recife|Maceio|Belem|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Rio_Branco|Araguaina|Santarem|Noronha|Eirunepe)$/,
+      SG: /^Asia\/Singapore$/,
+      PL: /^Europe\/Warsaw$/,
+      DE: /^Europe\/(Berlin|Busingen)$/,
+      GB: /^Europe\/(London|Jersey|Guernsey|Isle_of_Man|Belfast)$/,
+      US: /^(America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Adak|Boise|Detroit|Juneau|Sitka|Nome|Yakutat|Metlakatla|Menominee|Indiana\/.+|Kentucky\/.+|North_Dakota\/.+)|Pacific\/Honolulu)$/,
+      CA: /^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Cambridge_Bay|Inuvik|Iqaluit|Rankin_Inlet|Resolute|Atikokan|Blanc-Sablon|Swift_Current|Thunder_Bay|Nipigon|Rainy_River|Yellowknife)$/,
+      AU: /^Australia\/.+$/
+    };
     try {
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-      if (/^America\/(Mexico_City|Cancun|Merida|Monterrey|Matamoros|Chihuahua|Ciudad_Juarez|Ojinaga|Mazatlan|Bahia_Banderas|Hermosillo|Tijuana)$/.test(tz)) set.add('MX');
-      if (/^America\/(Sao_Paulo|Bahia|Fortaleza|Recife|Maceio|Belem|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Rio_Branco|Araguaina|Santarem|Noronha|Eirunepe)$/.test(tz)) set.add('BR');
+      Object.keys(byZone).forEach(c => { if (byZone[c].test(tz)) set.add(c); });
     } catch(e){}
+    // Language region only for countries where it is a reliable hint
+    // (many phones elsewhere use en-US, so US/GB/CA/AU rely on the time zone).
     (navigator.languages || [navigator.language || '']).forEach(l => {
-      const m = String(l).match(/[-_]([A-Za-z]{2})$/); if (m && /^(MX|BR)$/i.test(m[1])) set.add(m[1].toUpperCase());
+      const m = String(l).match(/[-_]([A-Za-z]{2})$/); if (m && /^(MX|BR|SG|PL|DE)$/i.test(m[1])) set.add(m[1].toUpperCase());
     });
     return set;
   })();
