@@ -588,7 +588,14 @@
       GB: /^Europe\/(London|Jersey|Guernsey|Isle_of_Man|Belfast)$/,
       US: /^(America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Adak|Boise|Detroit|Juneau|Sitka|Nome|Yakutat|Metlakatla|Menominee|Indiana\/.+|Kentucky\/.+|North_Dakota\/.+)|Pacific\/Honolulu)$/,
       CA: /^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Cambridge_Bay|Inuvik|Iqaluit|Rankin_Inlet|Resolute|Atikokan|Blanc-Sablon|Swift_Current|Thunder_Bay|Nipigon|Rainy_River|Yellowknife)$/,
-      AU: /^Australia\/.+$/
+      AU: /^Australia\/.+$/,
+      AE: /^Asia\/Dubai$/,
+      SA: /^Asia\/Riyadh$/,
+      KW: /^Asia\/Kuwait$/,
+      QA: /^Asia\/Qatar$/,
+      BH: /^Asia\/Bahrain$/,
+      OM: /^Asia\/Muscat$/,
+      EG: /^Africa\/Cairo$/
     };
     try {
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
@@ -597,7 +604,7 @@
     // Language region only for countries where it is a reliable hint
     // (many phones elsewhere use en-US, so US/GB/CA/AU rely on the time zone).
     (navigator.languages || [navigator.language || '']).forEach(l => {
-      const m = String(l).match(/[-_]([A-Za-z]{2})$/); if (m && /^(MX|BR|SG|PL|DE)$/i.test(m[1])) set.add(m[1].toUpperCase());
+      const m = String(l).match(/[-_]([A-Za-z]{2})$/); if (m && /^(MX|BR|SG|PL|DE|AE|SA|KW|QA|BH|OM|EG)$/i.test(m[1])) set.add(m[1].toUpperCase());
     });
     return set;
   })();

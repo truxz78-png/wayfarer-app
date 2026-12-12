@@ -21,6 +21,11 @@
       "intro": "More travel insurance options for travelers in some countries."
     },
     {
+      "id": "esim",
+      "title": "eSIM & mobile data",
+      "intro": "More eSIM data plans for travelers in some countries."
+    },
+    {
       "id": "hotels",
       "title": "More places to stay",
       "intro": "Extra hotel search options and hotel memberships."
@@ -1032,6 +1037,87 @@
       },
       "expect": [
         "byfood"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad eSIM",
+      "category": "esim",
+      "desc": "Prepaid travel eSIM data plans from Nomad (for travelers in the Gulf and Egypt)",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "AE",
+        "SA",
+        "KW",
+        "QA",
+        "BH",
+        "OM",
+        "EG"
+      ],
+      "links": {
+        "primary": "https://go.urtrackinglink.com/aff_c?offer_id=1904&aff_id=175079",
+        "backup": null,
+        "official": "https://www.nomadesim.com/"
+      },
+      "expect": [
+        "nomadesim"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "yasisland",
+      "name": "Yas Island Abu Dhabi",
+      "category": "tours",
+      "desc": "Theme park tickets and packages on Yas Island, Abu Dhabi (for travelers in the UAE)",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "AE"
+      ],
+      "links": {
+        "primary": "https://go.urtrackinglink.com/aff_c?offer_id=1548&aff_id=175079",
+        "backup": null,
+        "official": "https://www.yasisland.com/"
+      },
+      "expect": [
+        "yasisland"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "ferrariworld",
+      "name": "Ferrari World Abu Dhabi",
+      "category": "tours",
+      "desc": "Tickets for Ferrari World, the Ferrari theme park in Abu Dhabi (for travelers in the UAE)",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "AE"
+      ],
+      "links": {
+        "primary": "https://go.urtrackinglink.com/aff_c?offer_id=1530&aff_id=175079",
+        "backup": null,
+        "official": "https://www.ferrariworldabudhabi.com/"
+      },
+      "expect": [
+        "ferrariworld"
       ],
       "active": "primary",
       "fails": {
