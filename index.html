@@ -595,7 +595,9 @@
       QA: /^Asia\/Qatar$/,
       BH: /^Asia\/Bahrain$/,
       OM: /^Asia\/Muscat$/,
-      EG: /^Africa\/Cairo$/
+      EG: /^Africa\/Cairo$/,
+      SK: /^Europe\/Bratislava$/,
+      CZ: /^Europe\/Prague$/
     };
     try {
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
@@ -604,7 +606,7 @@
     // Language region only for countries where it is a reliable hint
     // (many phones elsewhere use en-US, so US/GB/CA/AU rely on the time zone).
     (navigator.languages || [navigator.language || '']).forEach(l => {
-      const m = String(l).match(/[-_]([A-Za-z]{2})$/); if (m && /^(MX|BR|SG|PL|DE|AE|SA|KW|QA|BH|OM|EG)$/i.test(m[1])) set.add(m[1].toUpperCase());
+      const m = String(l).match(/[-_]([A-Za-z]{2})$/); if (m && /^(MX|BR|SG|PL|DE|AE|SA|KW|QA|BH|OM|EG|SK|CZ)$/i.test(m[1])) set.add(m[1].toUpperCase());
     });
     return set;
   })();

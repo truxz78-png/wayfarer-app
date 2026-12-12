@@ -898,6 +898,32 @@
       "last_check": "2026-12-08 03:01 UTC"
     },
     {
+      "id": "hauzi",
+      "name": "Hauzi",
+      "category": "hotels",
+      "desc": "Book cottages, apartments, guesthouses and hotels in Slovakia and Czechia",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "SK",
+        "CZ"
+      ],
+      "links": {
+        "primary": "https://rcpsj.com/g/i2t75blbqed2f8e3e048da5f34c616/",
+        "backup": null,
+        "official": "https://www.hauzi.sk/"
+      },
+      "expect": [
+        "hauzi"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
       "id": "italiarail",
       "name": "ItaliaRail",
       "category": "ground",
