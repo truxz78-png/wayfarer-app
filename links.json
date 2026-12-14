@@ -1003,6 +1003,50 @@
       }
     },
     {
+      "id": "mytrip",
+      "name": "MyTrip",
+      "category": "flights",
+      "desc": "Compare and book cheap flights worldwide on MyTrip",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://i07o.xyz/6b1f5796d7f86",
+        "backup": null,
+        "official": "https://www.mytrip.com/"
+      },
+      "expect": [
+        "mytrip"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "onetravel",
+      "name": "OneTravel",
+      "category": "flights",
+      "desc": "Find flight deals and discount airfares on OneTravel",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://i05o.xyz/6b1fee66d8f87",
+        "backup": null,
+        "official": "https://www.onetravel.com/"
+      },
+      "expect": [
+        "onetravel"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
       "id": "income",
       "name": "Income Insurance",
       "category": "insurance",
@@ -1144,6 +1188,57 @@
       },
       "expect": [
         "ferrariworld"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "ticketnetwork",
+      "name": "TicketNetwork",
+      "category": "tours",
+      "desc": "Tickets for concerts, sports and theater in the US and Canada",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "US",
+        "CA"
+      ],
+      "links": {
+        "primary": "https://z05o.xyz/6b1fef682a343",
+        "backup": null,
+        "official": "https://www.ticketnetwork.com/"
+      },
+      "expect": [
+        "ticketnetwork"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "leveltravel",
+      "name": "Level.Travel",
+      "category": "tours",
+      "desc": "Package holidays and tours for travelers from Russia",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "RU"
+      ],
+      "links": {
+        "primary": "https://ru.i08o.xyz/6b1ff0ed30e24?erid=2SDnjboujyq",
+        "backup": null,
+        "official": "https://level.travel/"
+      },
+      "expect": [
+        "level.travel"
       ],
       "active": "primary",
       "fails": {
