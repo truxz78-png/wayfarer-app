@@ -1246,6 +1246,116 @@
         "backup": 0,
         "official": 0
       }
+    },
+    {
+      "id": "yesim",
+      "name": "Yesim",
+      "category": "esim",
+      "desc": "Travel eSIM data plans for 190+ countries",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://yesim.tpx.lu/pWo3lpzI",
+        "backup": null,
+        "official": "https://yesim.tech/"
+      },
+      "expect": [
+        "yesim"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "category": "esim",
+      "desc": "Affordable travel eSIM data plans from the makers of NordVPN",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://saily.tpx.lu/OCQzcZlE",
+        "backup": null,
+        "official": "https://saily.com/"
+      },
+      "expect": [
+        "saily"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "kiwitaxi",
+      "name": "Kiwitaxi",
+      "category": "transfers",
+      "desc": "Book private airport transfers worldwide with Kiwitaxi",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://kiwitaxi.tpx.lu/bYdGVll9",
+        "backup": null,
+        "official": "https://kiwitaxi.com/"
+      },
+      "expect": [
+        "kiwitaxi"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "welcomepickups",
+      "name": "Welcome Pickups",
+      "category": "transfers",
+      "desc": "Airport pickups with English-speaking drivers",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://tpx.lu/SF2lqh1g",
+        "backup": null,
+        "official": "https://www.welcomepickups.com/"
+      },
+      "expect": [
+        "welcomepickups"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "localrent",
+      "name": "Localrent",
+      "category": "ground",
+      "desc": "Rent a car from local companies, often without a deposit",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://localrent.tpx.lu/urdAE1IS",
+        "backup": null,
+        "official": "https://www.localrent.com/en/"
+      },
+      "expect": [
+        "localrent"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
     }
   ]
 }
