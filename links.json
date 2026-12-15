@@ -83,7 +83,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -113,7 +113,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -143,7 +143,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 202",
         "official": "ok: HTTP 202"
@@ -173,7 +173,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -203,7 +203,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "backup": "ok: HTTP 200",
@@ -234,7 +234,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -264,7 +264,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200"
       },
@@ -293,7 +293,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -320,9 +320,10 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "unclear: HTTP 403 (site blocks robots)",
+        "backup": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
       }
     },
@@ -347,7 +348,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
@@ -374,7 +375,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200"
       }
@@ -400,7 +401,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "unclear: slow or ignores robots (ReadTimeout)",
         "official": "unclear: slow or ignores robots (ReadTimeout)"
@@ -455,7 +456,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
@@ -507,7 +508,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -534,7 +535,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -561,7 +562,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -588,7 +589,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
@@ -615,7 +616,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
@@ -642,7 +643,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -665,13 +666,13 @@
       ],
       "active": "primary",
       "fails": {
-        "primary": 0,
+        "primary": 1,
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
-        "primary": "ok: HTTP 200",
+        "primary": "fail: ended on another site: tatrck.com",
         "official": "ok: HTTP 200"
       }
     },
@@ -696,7 +697,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "unclear: HTTP 423"
       }
@@ -722,7 +723,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
@@ -749,7 +750,7 @@
         "backup": 0,
         "official": 0
       },
-      "last_check": "2026-12-08 03:01 UTC",
+      "last_check": "2026-12-15 10:52 UTC",
       "last_result": {
         "primary": "unclear: stayed on redirect page ujhjj.com",
         "official": "ok: HTTP 200"
@@ -780,7 +781,7 @@
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
       },
-      "last_check": "2026-12-08 03:01 UTC"
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "gyg-surf",
@@ -807,7 +808,7 @@
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
       },
-      "last_check": "2026-12-08 03:01 UTC"
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "gyg-diving",
@@ -834,7 +835,7 @@
         "primary": "unclear: HTTP 403 (site blocks robots)",
         "official": "unclear: HTTP 403 (site blocks robots)"
       },
-      "last_check": "2026-12-08 03:01 UTC"
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "pricetravel",
@@ -864,7 +865,7 @@
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
       },
-      "last_check": "2026-12-08 03:01 UTC"
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "barcelo",
@@ -887,7 +888,7 @@
       ],
       "active": "primary",
       "fails": {
-        "primary": 1,
+        "primary": 2,
         "backup": 0,
         "official": 0
       },
@@ -895,7 +896,7 @@
         "primary": "fail: ended on another site: clk.tradedoubler.com",
         "official": "ok: HTTP 200"
       },
-      "last_check": "2026-12-08 03:01 UTC"
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "hauzi",
@@ -921,7 +922,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "unclear: HTTP 403 (site blocks robots)",
+        "official": "unclear: HTTP 403 (site blocks robots)"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "italiarail",
@@ -948,7 +954,7 @@
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
       },
-      "last_check": "2026-12-08 03:01 UTC"
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "discovercars",
@@ -975,7 +981,7 @@
         "primary": "ok: HTTP 200",
         "official": "ok: HTTP 200"
       },
-      "last_check": "2026-12-08 03:01 UTC"
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "gol",
@@ -1000,7 +1006,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "mytrip",
@@ -1022,7 +1033,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "unclear: HTTP 403 (site blocks robots)",
+        "official": "unclear: HTTP 403 (site blocks robots)"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "onetravel",
@@ -1044,7 +1060,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "income",
@@ -1069,7 +1090,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "pelago",
@@ -1091,7 +1117,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "byfood",
@@ -1113,7 +1144,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "nomad",
@@ -1141,10 +1177,15 @@
       ],
       "active": "primary",
       "fails": {
-        "primary": 0,
+        "primary": 1,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "fail: no connection (InvalidSchema)",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "yasisland",
@@ -1169,7 +1210,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "ferrariworld",
@@ -1194,7 +1240,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "ticketnetwork",
@@ -1220,7 +1271,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "leveltravel",
@@ -1245,7 +1301,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "yesim",
@@ -1267,7 +1328,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "saily",
@@ -1289,7 +1355,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "unclear: HTTP 403 (site blocks robots)",
+        "official": "unclear: HTTP 403 (site blocks robots)"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "kiwitaxi",
@@ -1311,7 +1382,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "unclear: HTTP 429 (site blocks robots)",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "welcomepickups",
@@ -1333,7 +1409,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     },
     {
       "id": "localrent",
@@ -1355,7 +1436,12 @@
         "primary": 0,
         "backup": 0,
         "official": 0
-      }
+      },
+      "last_result": {
+        "primary": "ok: HTTP 200",
+        "official": "ok: HTTP 200"
+      },
+      "last_check": "2026-12-15 10:52 UTC"
     }
   ]
 }
