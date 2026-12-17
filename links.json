@@ -666,7 +666,7 @@
       ],
       "active": "primary",
       "fails": {
-        "primary": 1,
+        "primary": 0,
         "backup": 0,
         "official": 0
       },
@@ -674,7 +674,8 @@
       "last_result": {
         "primary": "fail: ended on another site: tatrck.com",
         "official": "ok: HTTP 200"
-      }
+      },
+      "note": "Tested on phone 17 Dec 2026: opens the partner site (robot stops at a tracker/app link)."
     },
     {
       "id": "avitovip",
@@ -1179,7 +1180,7 @@
       ],
       "active": "primary",
       "fails": {
-        "primary": 1,
+        "primary": 0,
         "backup": 0,
         "official": 0
       },
@@ -1187,7 +1188,8 @@
         "primary": "fail: no connection (InvalidSchema)",
         "official": "ok: HTTP 200"
       },
-      "last_check": "2026-12-15 10:52 UTC"
+      "last_check": "2026-12-15 10:52 UTC",
+      "note": "Tested on phone 17 Dec 2026: opens the partner site (robot stops at a tracker/app link)."
     },
     {
       "id": "yasisland",

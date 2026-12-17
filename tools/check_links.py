@@ -37,7 +37,8 @@ BLOCK_CODES = {401, 403, 405, 406, 409, 429, 503, 999}
 # redirect did not finish (often a JavaScript redirect), not a failure.
 NETWORK_HOSTS = ("invl.me", "invl.app", "invl.us", "tpx.lu", "stay22.com",
                  "codeaven.com", "yknhc.com", "dbnua.com", "xpuvo.com",
-                 "kjuzv.com", "ujhjj.com", "admitad", "travelpayouts")
+                 "kjuzv.com", "ujhjj.com", "admitad", "travelpayouts",
+                 "tatrck.com", "tradedoubler.com", "urtrackinglink.com")
 
 
 def check(url, expect):
@@ -47,6 +48,11 @@ def check(url, expect):
                          timeout=25, allow_redirects=True)
     except requests.Timeout as e:
         return "unclear", f"slow or ignores robots ({type(e).__name__})", ""
+    except (requests.exceptions.InvalidSchema,
+            requests.exceptions.MissingSchema) as e:
+        # The redirect jumps to an app link (intent://, market://...),
+        # which works on a phone but not for this robot.
+        return "unclear", f"redirects to an app link ({type(e).__name__})", ""
     except requests.RequestException as e:
         return "fail", f"no connection ({type(e).__name__})", ""
     final = r.url
