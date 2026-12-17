@@ -1468,6 +1468,94 @@
         "backup": 0,
         "official": 0
       }
+    },
+    {
+      "id": "gettransfer",
+      "name": "GetTransfer",
+      "category": "transfers",
+      "desc": "Compare offers from drivers for airport and city transfers",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://gettransfer.tpx.lu/ha4UNWAr",
+        "backup": null,
+        "official": "https://gettransfer.com/"
+      },
+      "expect": [
+        "gettransfer"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "airhelp",
+      "name": "AirHelp",
+      "category": "claims",
+      "desc": "Claim compensation for delayed or cancelled flights",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://airhelp.tpx.lu/nnO8X81W",
+        "backup": null,
+        "official": "https://www.airhelp.com/"
+      },
+      "expect": [
+        "airhelp"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "qeeq",
+      "name": "QEEQ",
+      "category": "ground",
+      "desc": "Compare car rentals with price drop protection",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://qeeq.tpx.lu/k1Y6xPHy",
+        "backup": null,
+        "official": "https://www.qeeq.com/"
+      },
+      "expect": [
+        "qeeq"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "autoeurope",
+      "name": "Auto Europe",
+      "category": "ground",
+      "desc": "Car rentals worldwide from Hertz, Avis, Europcar, Sixt and more",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://autoeurope.tpx.lu/MrgxgGvR",
+        "backup": null,
+        "official": "https://www.autoeurope.eu/"
+      },
+      "expect": [
+        "autoeurope"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
     }
   ]
 }
