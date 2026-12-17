@@ -1446,6 +1446,28 @@
         "official": "ok: HTTP 200"
       },
       "last_check": "2026-12-17 12:07 UTC"
+    },
+    {
+      "id": "gigsky",
+      "name": "GigSky",
+      "category": "esim",
+      "desc": "Travel eSIM data for 190+ countries, plus plans for cruises and flights",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://gigsky.tpx.lu/2SnR49j9",
+        "backup": null,
+        "official": "https://www.gigsky.com/"
+      },
+      "expect": [
+        "gigsky"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
     }
   ]
 }
