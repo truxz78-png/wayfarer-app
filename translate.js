@@ -67,7 +67,9 @@
 
   // Place names the translator writes wrong (it gave "Punta-cana").
   function fixNames(t) {
-    return String(t).replace(/Punta[\s\u2010-\u2015-]*cana/gi, 'Punta Cana');
+    return String(t).replace(/Punta[\s\u2010-\u2015-]*cana/gi, 'Punta Cana')
+      // Spanish button "See how it works": the translator drops the accent.
+      .replace(/\b(Mira|Vea|Ve|Mire) como funciona/g, '$1 cómo funciona');
   }
   var brandSet = {};
   function addBrand(name) { if (name) brandSet[String(name).trim().toLowerCase()] = true; }
