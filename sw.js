@@ -1,4 +1,4 @@
-const CACHE_NAME = "wayfarer-v4";
+const CACHE_NAME = "wayfarer-v5";
 const urlsToCache = [
   "/wayfarer-app/",
   "/wayfarer-app/index.html",
@@ -27,6 +27,8 @@ self.addEventListener("activate", (event) => {
 });
 
 self.addEventListener("fetch", (event) => {
+  // Videos go straight to the network: cached video files fail to play.
+  if (event.request.url.includes("/video/")) return;
   event.respondWith(
     fetch(event.request)
       .then((response) => {

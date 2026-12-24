@@ -422,6 +422,39 @@
     color: var(--parchment-dim);
     margin: 0;
   }
+  .watch-btn{
+    display: inline-flex; align-items: center; gap: 7px;
+    margin-top: 14px;
+    font: inherit; font-size: 13.5px; font-weight: 600;
+    color: var(--gold);
+    background: transparent;
+    border: 1px solid rgba(255,178,56,0.55);
+    border-radius: 999px;
+    padding: 7px 14px;
+    cursor: pointer;
+  }
+  .watch-btn:active{ background: rgba(255,178,56,0.15); }
+  .watch-btn:focus-visible{ outline: 2px solid var(--gold); outline-offset: 2px; }
+  .watch-btn .play{ font-size: 11px; }
+  .video-modal{
+    position: fixed; inset: 0; z-index: 1000;
+    background: rgba(5,12,20,0.88);
+    display: none; align-items: center; justify-content: center;
+    padding: 16px;
+  }
+  .video-modal.open{ display: flex; }
+  .video-modal video{
+    max-width: 100%; max-height: 86vh;
+    border-radius: 14px; background: #000;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+  }
+  .video-close{
+    position: absolute; top: 14px; inset-inline-end: 14px;
+    width: 42px; height: 42px; border-radius: 50%;
+    border: 1px solid rgba(255,178,56,0.6);
+    background: rgba(14,34,51,0.9); color: var(--gold);
+    font-size: 20px; line-height: 1; cursor: pointer;
+  }
 </style>
 </head>
 <body>
@@ -434,7 +467,13 @@
         <h1>Wayfarer</h1>
       </div>
       <p>Real destination guides and trip-prep tips, with links to trusted booking partners.</p>
+      <button type="button" class="watch-btn" id="watch-btn"><span class="play" aria-hidden="true" translate="no">▶</span><span>See how it works</span></button>
     </header>
+
+    <div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Wayfarer video">
+      <button type="button" class="video-close" id="video-close" aria-label="Close" translate="no">✕</button>
+      <video id="promo-video" src="/wayfarer-app/video/wayfarer.mp4" poster="/wayfarer-app/video/wayfarer-poster.jpg" preload="none" playsinline controls></video>
+    </div>
 
     <nav class="section-nav" aria-label="Sections">
       <a href="#guides">Hotel guides</a>
@@ -811,6 +850,20 @@
   }
 </script>
 
+<script>
+(function(){
+  var btn=document.getElementById('watch-btn'), modal=document.getElementById('video-modal'),
+      vid=document.getElementById('promo-video'), x=document.getElementById('video-close');
+  if(!btn||!modal||!vid) return;
+  function openV(){ modal.classList.add('open'); try{ vid.currentTime=0; var p=vid.play(); if(p&&p.catch) p.catch(function(){}); }catch(e){} }
+  function closeV(){ try{ vid.pause(); }catch(e){} modal.classList.remove('open'); }
+  btn.addEventListener('click', openV);
+  x.addEventListener('click', closeV);
+  modal.addEventListener('click', function(e){ if(e.target===modal) closeV(); });
+  vid.addEventListener('ended', closeV);
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeV(); });
+})();
+</script>
 <script src="/wayfarer-app/translate.js"></script>
 </body>
 </html>
