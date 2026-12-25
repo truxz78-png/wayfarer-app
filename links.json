@@ -1581,6 +1581,203 @@
         "official": "ok: HTTP 200"
       },
       "last_check": "2026-12-21 21:43 UTC"
+    },
+    {
+      "id": "gotogate",
+      "name": "Gotogate",
+      "category": "flights",
+      "desc": "Search and book cheap flights to destinations worldwide",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://i08o.xyz/6b2e9ed6e08e7",
+        "backup": null,
+        "official": "https://www.gotogate.com/"
+      },
+      "expect": [
+        "gotogate"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "interhome",
+      "name": "Interhome",
+      "category": "hotels",
+      "desc": "Holiday homes and apartments across Europe",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "DE"
+      ],
+      "links": {
+        "primary": "https://trackerpro.org/6b2ea190d8671",
+        "backup": null,
+        "official": "https://www.interhome.de/"
+      },
+      "expect": [
+        "interhome"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "hotelspecials",
+      "name": "HotelSpecials",
+      "category": "hotels",
+      "desc": "Hotel deals and short breaks with breakfast and extras",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "DE"
+      ],
+      "links": {
+        "primary": "https://z05o.xyz/6b2e96590ff60",
+        "backup": null,
+        "official": "https://www.hotelspecials.de/"
+      },
+      "expect": [
+        "hotelspecials"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "fitreisen",
+      "name": "Fit Reisen",
+      "category": "hotels",
+      "desc": "Wellness, spa and health holidays",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "DE"
+      ],
+      "links": {
+        "primary": "https://i03o.xyz/6b2ea2f31744f",
+        "backup": null,
+        "official": "https://www.fitreisen.de/"
+      },
+      "expect": [
+        "fitreisen"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "jetcamp",
+      "name": "JetCamp",
+      "category": "hotels",
+      "desc": "Camping holidays in mobile homes and glamping tents",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "DE"
+      ],
+      "links": {
+        "primary": "https://io10.info/6b2ea4119bbc7",
+        "backup": null,
+        "official": "https://www.jetcamp.com/de/"
+      },
+      "expect": [
+        "jetcamp"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "sunweb",
+      "name": "Sunweb Wintersport",
+      "category": "tours",
+      "desc": "Ski holidays with accommodation and ski passes",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "DE"
+      ],
+      "links": {
+        "primary": "https://i08o.xyz/6b2ea36dbcd4b",
+        "backup": null,
+        "official": "https://www.sunweb.de/"
+      },
+      "expect": [
+        "sunweb"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "holidaypark",
+      "name": "Holiday Park",
+      "category": "tours",
+      "desc": "Theme park tickets and short breaks",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "DE"
+      ],
+      "links": {
+        "primary": "https://z05o.xyz/6b2ea931239ae",
+        "backup": null,
+        "official": "https://www.plopsa.com/de"
+      },
+      "expect": [
+        "plopsa"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "parkos",
+      "name": "Parkos",
+      "category": "ground",
+      "desc": "Compare and book airport parking",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "DE"
+      ],
+      "links": {
+        "primary": "https://i08o.xyz/6b2ea9de8df2b",
+        "backup": null,
+        "official": "https://parkos.de/"
+      },
+      "expect": [
+        "parkos"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
     }
   ]
 }
