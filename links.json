@@ -59,6 +59,11 @@
       "id": "gear",
       "title": "Travel gear",
       "intro": "Useful things to pack for the road."
+    },
+    {
+      "id": "pets",
+      "title": "Travelling with pets",
+      "intro": "Services for trips with your pet: pet transport, pet travel insurance and help if your pet gets lost while you travel."
     }
   ],
   "partners": [
@@ -1771,6 +1776,28 @@
       },
       "expect": [
         "parkos"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      }
+    },
+    {
+      "id": "crumb",
+      "name": "Crumb",
+      "category": "pets",
+      "desc": "Smart QR pet tag so anyone who finds your lost pet can contact you, at home or abroad",
+      "affiliate": true,
+      "enabled": true,
+      "links": {
+        "primary": "https://track.crumb.pet/6b22154c7c1dd/click",
+        "backup": null,
+        "official": "https://crumb.pet/"
+      },
+      "expect": [
+        "crumb"
       ],
       "active": "primary",
       "fails": {
