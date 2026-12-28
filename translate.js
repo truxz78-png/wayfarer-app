@@ -137,8 +137,13 @@
       (function (job) {
         running++;
         requestTranslation(job.text)
-          .then(function (t) { if (t) { cache[job.text] = t; saveCache(); job.done(t); } })
-          .catch(function () { /* stay in English for this text */ })
+          .then(function (t) { if (t) { cache[job.text] = t; saveCache(); job.done(t); } else throw new Error('empty'); })
+          .catch(function () {
+            // Busy or slow connection: try again a little later (up to 3 more times),
+            // so a text is not left in English just because one request failed.
+            job.tries = (job.tries || 0) + 1;
+            if (job.tries <= 3) setTimeout(function () { queue.push(job); pump(); }, 1500 * job.tries);
+          })
           .then(function () { running--; pump(); });
       })(queue.shift());
     }
