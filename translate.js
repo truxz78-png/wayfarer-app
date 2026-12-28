@@ -84,6 +84,8 @@
 
   var cache = {};
   try { cache = JSON.parse(localStorage.getItem(CACHE_KEY) || '{}') || {}; } catch (e) { cache = {}; }
+  // Drop saved "translations" that came back still in English (they would stay stuck forever).
+  Object.keys(cache).forEach(function (k) { if (k.split(' ').length > 1 && String(cache[k]).trim() === k.trim()) delete cache[k]; });
   var saveTimer = null;
   function saveCache() {
     clearTimeout(saveTimer);
@@ -121,7 +123,7 @@
     var url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=' +
       SOURCE + '&tl=' + encodeURIComponent(LANG) + '&dt=t&q=' + encodeURIComponent(text);
     var ctrl = ('AbortController' in window) ? new AbortController() : null;
-    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 12000) : null;
     return fetch(url, ctrl ? { signal: ctrl.signal } : {})
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (data) {
@@ -130,24 +132,56 @@
       });
   }
 
-  // Simple queue so we never send too many requests at once.
+  // Texts are sent in small groups (one line each) instead of one request per text:
+  // a page in a new language needs about 15 requests instead of 350, so Google
+  // does not slow the phone down and nothing is left in English.
+  var MAX_GROUP_CHARS = 1400, MAX_GROUP_ITEMS = 40;
   var queue = [], running = 0;
+  function oneLine(t) { return String(t).replace(/\s+/g, ' ').trim(); }
+  function saveResult(job, t) {
+    if (!t) throw new Error('empty');
+    // A sentence that comes back unchanged is not saved, so it is asked again next time.
+    if (t.trim() !== job.text.trim() || job.text.split(' ').length < 2) { cache[job.text] = t; saveCache(); }
+    job.done(t);
+  }
+  function retry(job) {
+    job.tries = (job.tries || 0) + 1;
+    if (job.tries <= 3) setTimeout(function () { job.single = true; queue.push(job); pump(); }, 2000 * job.tries);
+  }
   function pump() {
     while (running < MAX_PARALLEL && queue.length) {
-      (function (job) {
+      var group = [], size = 0;
+      if (queue[0].single) group.push(queue.shift());
+      else {
+        while (queue.length && !queue[0].single && group.length < MAX_GROUP_ITEMS &&
+               (group.length === 0 || size + queue[0].text.length < MAX_GROUP_CHARS)) {
+          size += queue[0].text.length + 1;
+          group.push(queue.shift());
+        }
+      }
+      (function (group) {
         running++;
-        requestTranslation(job.text)
-          .then(function (t) { if (t) { cache[job.text] = t; saveCache(); job.done(t); } else throw new Error('empty'); })
-          .catch(function () {
-            // Busy or slow connection: try again a little later (up to 3 more times),
-            // so a text is not left in English just because one request failed.
-            job.tries = (job.tries || 0) + 1;
-            if (job.tries <= 3) setTimeout(function () { queue.push(job); pump(); }, 1500 * job.tries);
+        requestTranslation(group.map(function (j) { return oneLine(j.text); }).join('\n'))
+          .then(function (all) {
+            var parts = String(all || '').split('\n');
+            if (group.length === 1) { saveResult(group[0], parts.join(' ').trim()); return; }
+            if (parts.length !== group.length) {
+              // The lines did not come back one by one: ask for each text alone.
+              group.forEach(function (j) { j.single = true; queue.push(j); });
+              return;
+            }
+            group.forEach(function (j, i) {
+              try { saveResult(j, parts[i].trim()); } catch (e) { retry(j); }
+            });
           })
+          .catch(function () { group.forEach(retry); })
           .then(function () { running--; pump(); });
-      })(queue.shift());
+      })(group);
     }
   }
+  // Let the first texts of the page gather before sending (one short pause).
+  var pumpTimer = null;
+  function schedulePump() { if (!pumpTimer) pumpTimer = setTimeout(function () { pumpTimer = null; pump(); }, 60); }
   var pending = {};
   function translateText(text, apply, urgent) {
     if (cache[text]) { apply(cache[text]); return; }
@@ -157,7 +191,7 @@
       (pending[text] || []).forEach(function (fn) { fn(t); });
       delete pending[text];
     } });
-    pump();
+    schedulePump();
   }
 
   var done = typeof WeakSet !== 'undefined' ? new WeakSet() : null;
