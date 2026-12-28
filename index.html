@@ -481,6 +481,7 @@
       <a href="#trip-prep">Trip prep</a>
       <a href="#quick-book">Quick booking</a>
       <a href="#partners">More partners</a>
+      <a href="#pets" id="nav-pets" style="display:none">Pets</a>
     </nav>
 
     <div class="guides" id="guides">
@@ -692,6 +693,11 @@
       if (!items.length) return;
       const d = document.createElement('details');
       d.className = 'guide-article';
+      if (cat.id === 'pets') {
+        d.id = 'pets';
+        // Show the "Pets" tab in the top bar only where a featured pet partner is available.
+        if (items.some(p => p.nav)) { const t = document.getElementById('nav-pets'); if (t) t.style.display = ''; }
+      }
       d.innerHTML = `<summary><h3>${esc(cat.title)}</h3></summary>
         <p>${esc(cat.intro || '')}</p>
         <ul class="partner-list">${items.map(p => `
@@ -813,8 +819,11 @@
   (function(){
     const nav = document.querySelector('.section-nav');
     if (!nav) return;
-    const tabs = Array.from(nav.querySelectorAll('a[href^="#"]'));
-    const sections = tabs.map(t => document.getElementById(t.getAttribute('href').slice(1)));
+    let tabs = [], sections = [];
+    function refresh(){
+      tabs = Array.from(nav.querySelectorAll('a[href^="#"]')).filter(t => t.style.display !== 'none');
+      sections = tabs.map(t => document.getElementById(t.getAttribute('href').slice(1)));
+    }
     function setActive(i){
       tabs.forEach((t, n) => {
         const on = n === i;
@@ -823,6 +832,7 @@
       });
     }
     function update(){
+      refresh();
       const doc = document.documentElement;
       doc.style.setProperty('--navh', nav.offsetHeight + 'px');
       if (window.innerHeight + window.scrollY >= doc.scrollHeight - 4) { setActive(tabs.length - 1); return; }

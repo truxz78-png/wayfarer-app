@@ -1785,6 +1785,32 @@
       }
     },
     {
+      "id": "starwood",
+      "name": "Starwood Pet Travel",
+      "category": "pets",
+      "desc": "International pet relocation from the USA: they handle the paperwork, flights and door-to-door transport for your pet",
+      "affiliate": true,
+      "enabled": true,
+      "only": [
+        "US"
+      ],
+      "links": {
+        "primary": "https://app.starwoodpet.com/quote-request/?partner=wayfarer",
+        "backup": null,
+        "official": "https://www.starwoodpet.com/"
+      },
+      "expect": [
+        "starwoodpet"
+      ],
+      "active": "primary",
+      "fails": {
+        "primary": 0,
+        "backup": 0,
+        "official": 0
+      },
+      "nav": true
+    },
+    {
       "id": "crumb",
       "name": "Crumb",
       "category": "pets",
