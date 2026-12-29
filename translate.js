@@ -184,6 +184,8 @@
   function schedulePump() { if (!pumpTimer) pumpTimer = setTimeout(function () { pumpTimer = null; pump(); }, 60); }
   var pending = {};
   function translateText(text, apply, urgent) {
+    var key = oneLine(text);
+    if (prepared[key]) { apply(prepared[key]); return; }
     if (cache[text]) { apply(cache[text]); return; }
     if (pending[text]) { pending[text].push(apply); return; }
     pending[text] = [apply];
@@ -335,6 +337,25 @@
     else build();
   }
 
-  if (document.readyState !== 'loading') start();
-  else document.addEventListener('DOMContentLoaded', start);
+  // Translations prepared in advance by the robot (i18n/<lang>.json) are loaded
+  // first: the page appears complete and correct at once, without asking Google.
+  // Only a text that is not in that file is translated live.
+  var prepared = {};
+  var dictReady = false, domReady = document.readyState !== 'loading';
+  function go() { if (dictReady && domReady) { dictReady = false; start(); } }
+  (function loadPrepared() {
+    var finished = false;
+    function finish() { if (finished) return; finished = true; dictReady = true; go(); }
+    setTimeout(finish, 2500); // slow connection: start anyway, live translation fills in
+    try {
+      fetch('/wayfarer-app/i18n/' + encodeURIComponent(LANG) + '.json', { cache: 'no-cache' })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) {
+          Object.keys(d || {}).forEach(function (k) { prepared[oneLine(k)] = d[k]; });
+        })
+        .catch(function () {})
+        .then(finish);
+    } catch (e) { finish(); }
+  })();
+  if (!domReady) document.addEventListener('DOMContentLoaded', function () { domReady = true; go(); });
 })();

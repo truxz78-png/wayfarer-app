@@ -1,0 +1,66 @@
+name: Prepare translations
+
+# Translates every text of Wayfarer into all the languages of the 🌐 menu
+# in advance (i18n/<lang>.json), so visitors see the app fully translated
+# at once. Runs when a page or links.json changes, every day (to finish
+# any language Google did not answer), or by hand from the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'app.html'
+      - 'privacy.html'
+      - 'terms.html'
+      - 'hidden-trends-2027.html'
+      - 'links.json'
+      - 'translate.js'
+  schedule:
+    - cron: '41 7 * * *'   # every day, 3:41 AM in the Dominican Republic
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: i18n
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install tools
+        run: |
+          pip install requests playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Collect all texts of the app
+        run: python tools/i18n_collect.py
+
+      - name: Translate missing texts
+        env:
+          TR_TIME_LIMIT: '1500'
+        run: python tools/i18n_translate.py
+
+      - name: Save translations
+        run: |
+          git config user.name "wayfarer-bot"
+          git config user.email "wayfarer-bot@users.noreply.github.com"
+          git add i18n
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Prepare translations"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 10
+          done
+          exit 1
