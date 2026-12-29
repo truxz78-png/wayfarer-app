@@ -1,68 +1,68 @@
 # Translation report
 
-Texts: 346 · Languages: 71 · Missing in total: 24566
+Texts: 346 · Languages: 71 · Missing in total: 4319
 
 | Language | Translated | Missing | Unchanged (still English) |
 |---|---|---|---|
-| es | 0 | 346 | 0 |
-| pt | 0 | 346 | 0 |
-| fr | 0 | 346 | 0 |
-| de | 0 | 346 | 0 |
-| it | 0 | 346 | 0 |
-| nl | 0 | 346 | 0 |
-| ru | 0 | 346 | 0 |
-| uk | 0 | 346 | 0 |
-| pl | 0 | 346 | 0 |
-| cs | 0 | 346 | 0 |
-| sk | 0 | 346 | 0 |
-| sl | 0 | 346 | 0 |
-| hr | 0 | 346 | 0 |
-| sr | 0 | 346 | 0 |
-| bg | 0 | 346 | 0 |
-| mk | 0 | 346 | 0 |
-| ro | 0 | 346 | 0 |
-| hu | 0 | 346 | 0 |
-| el | 0 | 346 | 0 |
-| tr | 0 | 346 | 0 |
-| ar | 0 | 346 | 0 |
-| iw | 0 | 346 | 0 |
-| fa | 0 | 346 | 0 |
-| ur | 0 | 346 | 0 |
-| hi | 0 | 346 | 0 |
-| bn | 0 | 346 | 0 |
-| pa | 0 | 346 | 0 |
-| gu | 0 | 346 | 0 |
-| mr | 0 | 346 | 0 |
-| ta | 0 | 346 | 0 |
-| te | 0 | 346 | 0 |
-| kn | 0 | 346 | 0 |
-| ml | 0 | 346 | 0 |
-| si | 0 | 346 | 0 |
-| ne | 0 | 346 | 0 |
-| zh-CN | 0 | 346 | 0 |
-| zh-TW | 0 | 346 | 0 |
-| ja | 0 | 346 | 0 |
-| ko | 0 | 346 | 0 |
-| th | 0 | 346 | 0 |
-| vi | 0 | 346 | 0 |
-| id | 0 | 346 | 0 |
-| ms | 0 | 346 | 0 |
-| tl | 0 | 346 | 0 |
-| km | 0 | 346 | 0 |
-| lo | 0 | 346 | 0 |
-| my | 0 | 346 | 0 |
-| mn | 0 | 346 | 0 |
-| kk | 0 | 346 | 0 |
-| ky | 0 | 346 | 0 |
-| uz | 0 | 346 | 0 |
-| az | 0 | 346 | 0 |
-| ka | 0 | 346 | 0 |
-| hy | 0 | 346 | 0 |
-| sq | 0 | 346 | 0 |
-| et | 0 | 346 | 0 |
-| lv | 0 | 346 | 0 |
-| lt | 0 | 346 | 0 |
-| fi | 0 | 346 | 0 |
+| es | 346 | 0 | 0 |
+| pt | 346 | 0 | 0 |
+| fr | 346 | 0 | 0 |
+| de | 346 | 0 | 0 |
+| it | 346 | 0 | 3 |
+| nl | 346 | 0 | 0 |
+| ru | 346 | 0 | 0 |
+| uk | 346 | 0 | 0 |
+| pl | 346 | 0 | 0 |
+| cs | 346 | 0 | 0 |
+| sk | 346 | 0 | 0 |
+| sl | 346 | 0 | 0 |
+| hr | 346 | 0 | 0 |
+| sr | 346 | 0 | 0 |
+| bg | 346 | 0 | 0 |
+| mk | 346 | 0 | 0 |
+| ro | 346 | 0 | 0 |
+| hu | 346 | 0 | 0 |
+| el | 346 | 0 | 1 |
+| tr | 346 | 0 | 0 |
+| ar | 346 | 0 | 0 |
+| iw | 346 | 0 | 0 |
+| fa | 346 | 0 | 0 |
+| ur | 346 | 0 | 0 |
+| hi | 346 | 0 | 0 |
+| bn | 346 | 0 | 0 |
+| pa | 346 | 0 | 0 |
+| gu | 346 | 0 | 0 |
+| mr | 346 | 0 | 0 |
+| ta | 346 | 0 | 0 |
+| te | 346 | 0 | 0 |
+| kn | 346 | 0 | 0 |
+| ml | 346 | 0 | 0 |
+| si | 346 | 0 | 0 |
+| ne | 346 | 0 | 0 |
+| zh-CN | 346 | 0 | 0 |
+| zh-TW | 346 | 0 | 0 |
+| ja | 346 | 0 | 0 |
+| ko | 346 | 0 | 0 |
+| th | 346 | 0 | 0 |
+| vi | 346 | 0 | 0 |
+| id | 346 | 0 | 0 |
+| ms | 346 | 0 | 0 |
+| tl | 346 | 0 | 1 |
+| km | 346 | 0 | 0 |
+| lo | 346 | 0 | 0 |
+| my | 346 | 0 | 0 |
+| mn | 346 | 0 | 0 |
+| kk | 346 | 0 | 0 |
+| ky | 346 | 0 | 1 |
+| uz | 346 | 0 | 0 |
+| az | 346 | 0 | 1 |
+| ka | 346 | 0 | 0 |
+| hy | 346 | 0 | 0 |
+| sq | 346 | 0 | 1 |
+| et | 346 | 0 | 0 |
+| lv | 346 | 0 | 0 |
+| lt | 346 | 0 | 0 |
+| fi | 179 | 167 | 3 |
 | sv | 0 | 346 | 0 |
 | no | 0 | 346 | 0 |
 | da | 0 | 346 | 0 |
@@ -78,3 +78,14 @@ Texts: 346 · Languages: 71 · Missing in total: 24566
 
 ## Sentences that came back unchanged
 
+- it: Best areas to stay in Bangkok on a budget
+- it: Book Eurowings flights directly with the airline
+- it: Book airport transfers with AvitoVIP
+- el: Wayfarer — Your Global Trip Kit
+- tl: 3. Advertising Identifier
+- ky: 2. Affiliate Links
+- az: 2. Affiliate Links
+- sq: 2. Affiliate Links
+- fi: Beach & sea activities
+- fi: Beyond the Caribbean
+- fi: Book the flight
