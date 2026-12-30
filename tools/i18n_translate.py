@@ -29,6 +29,57 @@ def one_line(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
+def brands():
+    """Names that must never be translated (Wayfarer, partners...)."""
+    src = open(os.path.join(ROOT, "translate.js"), encoding="utf-8").read()
+    block = src[src.find("var BRANDS"):src.find("];", src.find("var BRANDS"))]
+    names = set(re.findall(r"'([^']+)'", block)) | {"Wayfarer", "DriftforgeDev", "GetYourGuide"}
+    try:
+        links = json.load(open(os.path.join(ROOT, "links.json"), encoding="utf-8"))
+        names |= {p["name"] for p in links.get("partners", []) if p.get("name")}
+    except Exception:
+        pass
+    # Longest first, so "Rayna Tours" is protected before "Rayna".
+    return sorted((n for n in names if len(n) > 2), key=len, reverse=True)
+
+
+BRANDS = []
+
+
+def has_name(text, name):
+    return re.search(r"(?<![\w.])" + re.escape(name) + r"(?![\w])", text) is not None
+
+
+def protect(text):
+    """Swap brand names for codes Google leaves alone (XB0X, XB1X...)."""
+    found = []
+    for name in BRANDS:
+        if has_name(text, name):
+            code = f"XB{len(found)}X"
+            text = re.sub(r"(?<![\w.])" + re.escape(name) + r"(?![\w])", code, text)
+            found.append((code, name))
+    return text, found
+
+
+def restore(tr, found):
+    for code, name in found:
+        if code not in tr:
+            return None                      # a name got lost: do not save this one
+        tr = tr.replace(code, name)
+    return tr
+
+
+def ok_entry(src, tr):
+    """Keep a translation only if it still has every brand name and, for real
+    sentences, is not just the English text again."""
+    for name in BRANDS:
+        if has_name(src, name) and name not in tr:
+            return False
+    if len(src.split()) > 2 and one_line(tr) == one_line(src):
+        return False
+    return True
+
+
 class Blocked(Exception):
     pass
 
@@ -60,7 +111,9 @@ def ask(lang, lines, state):
 def translate_lang(lang, texts, state, deadline):
     path = os.path.join(DIR, f"{lang}.json")
     old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
-    out = {k: old[k] for k in texts if k in old}
+    # Keep every good translation already saved (also texts no longer on the page),
+    # so a bad run can never empty a language.
+    out = {k: v for k, v in old.items() if ok_entry(k, v)}
     todo = [t for t in texts if t not in out]
     try:
         i = 0
@@ -70,19 +123,20 @@ def translate_lang(lang, texts, state, deadline):
             group, size = [], 0
             while i < len(todo) and len(group) < GROUP_ITEMS and (not group or size + len(todo[i]) < GROUP_CHARS):
                 group.append(todo[i]); size += len(todo[i]) + 1; i += 1
-            res = ask(lang, [one_line(t) for t in group], state)
+            prot = [protect(one_line(t)) for t in group]
+            res = ask(lang, [p[0] for p in prot], state)
             if res is not None:
                 parts = res.split("\n")
-                if len(parts) == len(group):
-                    for t, tr in zip(group, parts):
-                        if tr.strip():
-                            out[t] = tr.strip()
-                else:                               # lines merged: ask one by one
-                    for t in group:
-                        r1 = ask(lang, [one_line(t)], state)
-                        if r1 and r1.strip():
-                            out[t] = r1.strip().replace("\n", " ")
+                if len(parts) != len(group):        # lines merged: ask one by one
+                    parts = []
+                    for p in prot:
+                        r1 = ask(lang, [p[0]], state)
+                        parts.append((r1 or "").replace("\n", " "))
                         time.sleep(PAUSE)
+                for t, p, tr in zip(group, prot, parts):
+                    tr = restore(tr.strip(), p[1]) if tr.strip() else None
+                    if tr and ok_entry(t, tr):
+                        out[t] = tr
             time.sleep(PAUSE)
     finally:
         with open(path, "w", encoding="utf-8") as f:
@@ -92,6 +146,7 @@ def translate_lang(lang, texts, state, deadline):
 
 
 def main():
+    BRANDS[:] = brands()
     texts = json.load(open(os.path.join(DIR, "texts.json"), encoding="utf-8"))
     if len(texts) < 50:
         print(f"texts.json has only {len(texts)} texts: stopping, nothing is changed.")
@@ -111,7 +166,7 @@ def main():
                 path = os.path.join(DIR, f"{lang}.json")
                 out = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
         missing = [t for t in texts if t not in out]
-        same = [t for t in texts if t in out and out[t] == one_line(t) and len(t.split()) > 2]
+        same = [t for t in texts if t in out and not ok_entry(t, out[t])]
         total_missing += len(missing)
         rows.append((lang, len(out), len(missing), same))
         print(f"{lang}: {len(out)}/{len(texts)} translated, {len(missing)} missing, {len(same)} unchanged")

@@ -1,6 +1,6 @@
 # Translation report
 
-Texts: 346 · Languages: 71 · Missing in total: 0
+Texts: 346 · Languages: 71 · Missing in total: 64
 
 | Language | Translated | Missing | Unchanged (still English) |
 |---|---|---|---|
@@ -8,7 +8,7 @@ Texts: 346 · Languages: 71 · Missing in total: 0
 | pt | 346 | 0 | 0 |
 | fr | 346 | 0 | 0 |
 | de | 346 | 0 | 0 |
-| it | 346 | 0 | 3 |
+| it | 346 | 0 | 0 |
 | nl | 346 | 0 | 0 |
 | ru | 346 | 0 | 0 |
 | uk | 346 | 0 | 0 |
@@ -17,23 +17,23 @@ Texts: 346 · Languages: 71 · Missing in total: 0
 | sk | 346 | 0 | 0 |
 | sl | 346 | 0 | 0 |
 | hr | 346 | 0 | 0 |
-| sr | 346 | 0 | 0 |
+| sr | 290 | 56 | 0 |
 | bg | 346 | 0 | 0 |
 | mk | 346 | 0 | 0 |
 | ro | 346 | 0 | 0 |
 | hu | 346 | 0 | 0 |
-| el | 346 | 0 | 1 |
+| el | 346 | 0 | 0 |
 | tr | 346 | 0 | 0 |
 | ar | 346 | 0 | 0 |
 | iw | 346 | 0 | 0 |
 | fa | 346 | 0 | 0 |
 | ur | 346 | 0 | 0 |
-| hi | 346 | 0 | 0 |
+| hi | 344 | 2 | 0 |
 | bn | 346 | 0 | 0 |
 | pa | 346 | 0 | 0 |
 | gu | 346 | 0 | 0 |
 | mr | 346 | 0 | 0 |
-| ta | 346 | 0 | 0 |
+| ta | 345 | 1 | 0 |
 | te | 346 | 0 | 0 |
 | kn | 346 | 0 | 0 |
 | ml | 346 | 0 | 0 |
@@ -47,26 +47,26 @@ Texts: 346 · Languages: 71 · Missing in total: 0
 | vi | 346 | 0 | 0 |
 | id | 346 | 0 | 0 |
 | ms | 346 | 0 | 0 |
-| tl | 346 | 0 | 1 |
+| tl | 345 | 1 | 0 |
 | km | 346 | 0 | 0 |
 | lo | 346 | 0 | 0 |
 | my | 346 | 0 | 0 |
 | mn | 346 | 0 | 0 |
 | kk | 346 | 0 | 0 |
-| ky | 346 | 0 | 1 |
+| ky | 345 | 1 | 0 |
 | uz | 346 | 0 | 0 |
-| az | 346 | 0 | 1 |
+| az | 345 | 1 | 0 |
 | ka | 346 | 0 | 0 |
 | hy | 346 | 0 | 0 |
-| sq | 346 | 0 | 1 |
+| sq | 345 | 1 | 0 |
 | et | 346 | 0 | 0 |
 | lv | 346 | 0 | 0 |
 | lt | 346 | 0 | 0 |
-| fi | 346 | 0 | 3 |
+| fi | 346 | 0 | 0 |
 | sv | 346 | 0 | 0 |
 | no | 346 | 0 | 0 |
 | da | 346 | 0 | 0 |
-| is | 346 | 0 | 1 |
+| is | 345 | 1 | 0 |
 | ca | 346 | 0 | 0 |
 | eu | 346 | 0 | 0 |
 | gl | 346 | 0 | 0 |
@@ -74,22 +74,7 @@ Texts: 346 · Languages: 71 · Missing in total: 0
 | sw | 346 | 0 | 0 |
 | zu | 346 | 0 | 0 |
 | am | 346 | 0 | 0 |
-| be | 346 | 0 | 3 |
+| be | 346 | 0 | 0 |
 
 ## Sentences that came back unchanged
 
-- it: Best areas to stay in Bangkok on a budget
-- it: Book Eurowings flights directly with the airline
-- it: Book airport transfers with AvitoVIP
-- el: Wayfarer — Your Global Trip Kit
-- tl: 3. Advertising Identifier
-- ky: 2. Affiliate Links
-- az: 2. Affiliate Links
-- sq: 2. Affiliate Links
-- fi: Beach & sea activities
-- fi: Beyond the Caribbean
-- fi: Book the flight
-- is: 2. Affiliate Links
-- be: The real cost of skipping travel insurance
-- be: The report gives clear numbers about them:
-- be: Theme park tickets and short breaks
