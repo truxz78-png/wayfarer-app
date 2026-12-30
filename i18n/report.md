@@ -1,6 +1,6 @@
 # Translation report
 
-Texts: 346 · Languages: 71 · Missing in total: 4319
+Texts: 346 · Languages: 71 · Missing in total: 0
 
 | Language | Translated | Missing | Unchanged (still English) |
 |---|---|---|---|
@@ -62,19 +62,19 @@ Texts: 346 · Languages: 71 · Missing in total: 4319
 | et | 346 | 0 | 0 |
 | lv | 346 | 0 | 0 |
 | lt | 346 | 0 | 0 |
-| fi | 179 | 167 | 3 |
-| sv | 0 | 346 | 0 |
-| no | 0 | 346 | 0 |
-| da | 0 | 346 | 0 |
-| is | 0 | 346 | 0 |
-| ca | 0 | 346 | 0 |
-| eu | 0 | 346 | 0 |
-| gl | 0 | 346 | 0 |
-| af | 0 | 346 | 0 |
-| sw | 0 | 346 | 0 |
-| zu | 0 | 346 | 0 |
-| am | 0 | 346 | 0 |
-| be | 0 | 346 | 0 |
+| fi | 346 | 0 | 3 |
+| sv | 346 | 0 | 0 |
+| no | 346 | 0 | 0 |
+| da | 346 | 0 | 0 |
+| is | 346 | 0 | 1 |
+| ca | 346 | 0 | 0 |
+| eu | 346 | 0 | 0 |
+| gl | 346 | 0 | 0 |
+| af | 346 | 0 | 0 |
+| sw | 346 | 0 | 0 |
+| zu | 346 | 0 | 0 |
+| am | 346 | 0 | 0 |
+| be | 346 | 0 | 3 |
 
 ## Sentences that came back unchanged
 
@@ -89,3 +89,7 @@ Texts: 346 · Languages: 71 · Missing in total: 4319
 - fi: Beach & sea activities
 - fi: Beyond the Caribbean
 - fi: Book the flight
+- is: 2. Affiliate Links
+- be: The real cost of skipping travel insurance
+- be: The report gives clear numbers about them:
+- be: Theme park tickets and short breaks
