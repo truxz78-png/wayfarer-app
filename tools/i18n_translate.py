@@ -93,6 +93,9 @@ def translate_lang(lang, texts, state, deadline):
 
 def main():
     texts = json.load(open(os.path.join(DIR, "texts.json"), encoding="utf-8"))
+    if len(texts) < 50:
+        print(f"texts.json has only {len(texts)} texts: stopping, nothing is changed.")
+        return
     state, deadline = {"ep": 0, "fails": 0}, time.time() + TIME_LIMIT
     rows, total_missing, blocked = [], 0, False
     for lang in langs():

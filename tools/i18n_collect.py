@@ -48,6 +48,8 @@ def main():
             for r in regions:
                 c = b.new_context(service_workers="block", locale="de-DE")
                 c.route("**/translate.googleapis.com/**", answer)
+                # Hide the prepared translations, so translate.js asks for every text.
+                c.route("**/i18n/*.json", lambda route: route.fulfill(status=404, body=""))
                 c.route(re.compile(r"^https?://(?!127\.0\.0\.1).*"), lambda route: route.abort()
                         if "translate.googleapis.com" not in route.request.url else route.fallback())
                 c.add_init_script("try{localStorage.setItem('wf_lang','de')}catch(e){}")
@@ -60,6 +62,12 @@ def main():
         b.close()
     srv.shutdown()
     out = sorted(texts)
+    path = os.path.join(ROOT, "i18n", "texts.json")
+    old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
+    if len(out) < max(50, len(old) * 0.7):
+        # Something went wrong (page did not load): never replace a good list with a bad one.
+        print(f"Only {len(out)} texts found (before: {len(old)}). Keeping the old list.")
+        sys.exit(1)
     with open(os.path.join(ROOT, "i18n", "texts.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=0)
         f.write("\n")
