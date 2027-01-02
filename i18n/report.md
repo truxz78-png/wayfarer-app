@@ -1,6 +1,6 @@
 # Translation report
 
-Texts: 346 · Languages: 71 · Missing in total: 64
+Texts: 346 · Languages: 71 · Missing in total: 63
 
 | Language | Translated | Missing | Unchanged (still English) |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Texts: 346 · Languages: 71 · Missing in total: 64
 | iw | 346 | 0 | 0 |
 | fa | 346 | 0 | 0 |
 | ur | 346 | 0 | 0 |
-| hi | 344 | 2 | 0 |
+| hi | 345 | 1 | 0 |
 | bn | 346 | 0 | 0 |
 | pa | 346 | 0 | 0 |
 | gu | 346 | 0 | 0 |
